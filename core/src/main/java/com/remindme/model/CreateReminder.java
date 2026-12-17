@@ -1,4 +1,12 @@
 package com.remindme.model;
 
-public class record {
+import java.time.Instant;
+
+public record CreateReminder(
+    String title,
+    String type,
+    String description,
+    Instant time
+) {
+
 }
